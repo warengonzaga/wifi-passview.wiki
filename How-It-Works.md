@@ -25,4 +25,8 @@ When you use this tool, you are able to extract the WiFi passwords stored on the
 
 > I'm aware of that command, the only reason why I use ``findstr`` instead of that command is that to make the tool more user-level that does not require any admin rights. For example, if you are about to use the tool in a machine that you don't own then you're not able to use the tool. Got the idea? If the tool does not require admin rights then we can avoid the UAC prompt and we can use the tool more efficiently, the command ``netsh wlan show profiles`` does not require admin rights that's why we can still use that and capture the data and save it to file using the ``findstr`` command. Brilliant?
 
+---
+
+Visit [FAQ section](https://github.com/WarenGonzaga/wifi-passview/wiki/Frequently-Asked-Questions) for more information.
+
 
